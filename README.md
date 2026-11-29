@@ -253,36 +253,3 @@ total = belanja - diskon
 | `input()` langsung dijumlah | hasilnya penggabungan string | `int(input(...))` |
 | `=` di dalam `if` | `SyntaxError` | `==` |
 
----
-
-## 10. Latihan Ujian
-
-1. Buat program yang minta 3 nilai, lalu tampilkan rata-ratanya.
-2. Minta sebuah angka, tampilkan `"genap"` kalau habis dibagi 2, `"ganjil"` kalau tidak.
-3. Minta nilai 0–100, lalu konversi ke huruf: A ≥ 80, B ≥ 70, C ≥ 60, D < 60.
-4. Hitung luas dan keliling lingkaran dari input diameter (π = 3.14).
-5. Minta umur. Kategori: anak < 12, remaja 12–17, dewasa ≥ 18.
-
-Kunci nomor 3:
-
-```python
-nilai = int(input("Nilai: "))
-if nilai >= 80:
-    huruf = "A"
-elif nilai >= 70:
-    huruf = "B"
-elif nilai >= 60:
-    huruf = "C"
-else:
-    huruf = "D"
-print("Nilai huruf:", huruf)
-```
-
-Kunci nomor 4:
-
-```python
-d = float(input("Diameter: "))
-r = d / 2
-print("Luas:", 3.14 * r * r)
-print("Keliling:", 3.14 * d)
-```
