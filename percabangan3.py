@@ -14,6 +14,7 @@ elif belanja > 30000:
     diskon = 0.2 * belanja
 else:
     print("Anda tidak mendapatkan diskon")
+    diskon = 0
 
 print("diskon Anda sebesar", diskon)
 total_bayar = belanja - diskon
