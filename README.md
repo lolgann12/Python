@@ -156,10 +156,10 @@ Tabel kebenaran:
 
 | a | b | a or b | a and b | a ^ b |
 |---|---|---|---|---|
-| F | F | F | F | F |
-| F | T | T | F | T |
-| T | F | T | F | T |
-| T | T | T | T | F |
+| False | False | False | False | False |
+| False | True | True | False | True |
+| True | False | True | False | True |
+| True | True | True | True | False |
 
 ---
 
