@@ -245,11 +245,14 @@ total = belanja - diskon
 
 ## 9. Ringkasan Kesalahan Umum
 
-| Kode | Masalah | Seharusnya |
+Kesalahan yang paling sering muncul saat menulis program. Kolom kanan adalah bentuk yang benar.
+
+| Kesalahan | Akibat | Seharusnya |
 |---|---|---|
-| `kel = 3.14 / diameter` | keliling = π × d, bukan dibagi | `3.14 * diameter` |
-| `print("Volume Tabung:", tinggitabung)` | yang dicetak tinggi, bukan volume | `volumetabung` |
-| `diskon` dipakai di luar `else` tanpa nilai | `NameError` saat belanja ≤ 30000 | `diskon = 0` di `else` |
-| `input()` langsung dijumlah | hasilnya penggabungan string | `int(input(...))` |
-| `=` di dalam `if` | `SyntaxError` | `==` |
+| `keliling = 3.14 / diameter` | rumus keliling jadi salah | `3.14 * diameter` |
+| `print("Volume tabung:", tinggitabung)` | yang tampil tinggi, bukan volume | `volumetabung` |
+| `diskon` dipakai padahal belum diberi nilai di cabang `else` | `NameError` saat belanja ≤ 30000 | `diskon = 0` di `else` |
+| `a = input(); b = input(); print(a + b)` | angka digabung (`53`), bukan dijumlah (`8`) | `int(input(...))` |
+| `if x = 5:` | `SyntaxError` | `if x == 5:` |
+| baris di dalam `if` tidak di-indentasi | `IndentationError` | 4 spasi di dalam blok |
 
